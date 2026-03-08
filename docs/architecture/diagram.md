@@ -1,5 +1,7 @@
 # Diagrama de Arquitetura — Tracking Service
 
+> Diagrama interativo: [Whimsical](https://whimsical.com/FSSrN1VR1MRnjnk2xg8ZeY)
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────────┐
 │                                  SmartEnvios Platform                                   │
