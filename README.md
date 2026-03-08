@@ -23,7 +23,7 @@ Tracking Service (NestJS)
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/<seu-usuario>/tracking-service.git
+git clone https://github.com/kleverfp94/tracking-service.git
 cd tracking-service
 
 # 2. Instale as dependências
